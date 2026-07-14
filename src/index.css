@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@keyframes cell-pop {
+  0% {
+    transform: scale(0.3);
+    border-radius: 100%;
+  }
+  70% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    border-radius: 0;
+  }
+}
+
+.cell-pop {
+  animation: cell-pop 0.25s ease-out;
+}
+
+.cell-visited {
+  background-color: var(--color-sky-300);
+  animation: cell-pop 0.4s ease-out;
+}
+
+.cell-visited-weight {
+  background-color: var(--color-sky-500);
+  animation: cell-pop 0.4s ease-out;
+}
+
+.cell-path {
+  background-color: var(--color-yellow-400);
+  animation: cell-pop 0.35s ease-out;
+}
